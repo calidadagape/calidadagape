@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agentes de Seguros</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .logo {
+      max-height: 60px;
+      margin-bottom: 10px;
+    }
+
+    h1, h2 {
+      margin: 0;
+    }
+
+    section {
+      padding: 30px 20px;
+    }
+
+    .polizas .tarjetas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .tarjeta {
+      background-color: white;
+      border: 1px solid #ccc;
+      padding: 15px;
+      width: 250px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+
+    .contacto form {
+      max-width: 400px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contacto label {
+      margin-bottom: 5px;
+    }
+
+    .contacto input {
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .contacto button {
+      padding: 10px;
+      background-color: #003366;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .contacto button:hover {
+      background-color: #0055a5;
+    }
+
+    footer {
+      background-color: #e9ecef;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Logo de la agencia" class="logo">
+    <h1>Agentes de Seguros</h1>
+  </header>
+
+  <section class="polizas">
+    <h2>Pólizas destacadas</h2>
+    <div class="tarjetas">
+      <div class="tarjeta">
+        <h3>Hugo Carrillo Corona</h3>
+        <p>Ramo: Vida</p>
+        <p>Plan: CONSOLIDA</p>
+      </div>
+      <div class="tarjeta">
+        <h3>Daniela Rangel</h3>
+        <p>Ramo: Autos</p>
+        <p>Plan: COMPLETO</p>
+      </div>
+      <div class="tarjeta">
+        <h3>María de la Luz Allende</h3>
+        <p>Ramo: GMM</p>
+        <p>Plan: PLATINO</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contacto">
+    <h2>Solicita contacto</h2>
+    <form>
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" name="correo" required>
+      <button type="submit">Enviar solicitud</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Ágape Patrimonial</p>
+  </footer>
+</body>
+</html>
